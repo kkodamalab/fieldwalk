@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#edf2ed">
+<meta name="description" content="Fieldwalk — デジタル街歩き・行動記録マップ">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./src/style.css">
+<title>Fieldwalk – Multimodal Behavior Mapping</title>
+</head>
+<body>
+<header class="topbar">
+  <a href="#record" class="identity"><img src="./icon.svg" alt=""><span><strong>Fieldwalk</strong><small>MULTIMODAL BEHAVIOR MAPPING</small></span></a>
+  <div class="top-actions"><span class="local-pill"><i></i><span id="connection">LOCAL</span></span><button id="language" class="plain" aria-label="Language">EN</button></div>
+</header>
+<div class="layout">
+  <nav id="nav" class="nav" aria-label="Main navigation"></nav>
+  <main>
+    <section class="heading"><div><p id="sectionLabel" class="eyebrow">RECORD</p><h1 id="heading">街歩き記録</h1></div><button class="outline" id="demo"></button></section>
+    <div id="notice" role="status" hidden></div>
+    <section id="workspace">
+      <div class="map-card">
+        <div class="map-head"><div><h2 id="mapTitle"></h2><p id="mapHint"></p></div><span class="state-pill" id="state"></span></div>
+        <div id="map" class="map" aria-label="Map"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <aside id="panel"></aside>
+    </section>
+    <section id="below"></section>
+  </main>
+</div>
+<dialog id="dialog"><div id="dialogBody"></div></dialog>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
